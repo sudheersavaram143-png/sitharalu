@@ -1,0 +1,6 @@
+{
+  "name": "Godavari Sithralu – Explore Godavari",
+  "description": "Discover the beauty of Konaseema, East Godavari, and West Godavari — nature, temples, food, festivals, interactive maps, travel roadmaps, and community photography.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
